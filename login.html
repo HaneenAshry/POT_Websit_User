@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="master.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Log_in</title>
+</head>
+
+<body>
+  <header>
+    <a href="#" class="logo">pot</a>
+    <nav class="navbar">
+      <a href="home.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="community.html">COMMUNITY</a>
+      <a href="login.html">LOGIN</a>
+      <a href="https://pot-on-top.netlify.app/">s1 HARDWARE</a>
+      <a href="https://pot-on-top.netlify.app/">s1 SOFTWARE</a>
+    </nav>
+  </header>
+
+
+    <main class="login-page">
+        <div class="login-container">
+        <h1>LOG IN</h1>
+    <!-- فورم لاخذ البيانات من اليوسر  -->
+    <form class="login-form">
+        <!-- مدخل للايميل  -->
+       <div class="input-group">
+                <i class="fas fa-envelope"></i> <label for="email-input"></label>
+                <input id="email-input" type="email" placeholder="YOUR EMAIL" required>
+                <hr class="input-line"> 
+            </div>
+        <br><br>
+        <!-- مدخل للباسورد -->
+        <div class="input-group">
+                <i class="fas fa-lock"></i> <label for="password-input"></label>
+                <input id="password-input" type="password" placeholder="PASSWORD" required>
+                <i onclick="show()" class="fas fa-eye-slash show-hide-password"></i> <hr class="input-line"> 
+            </div>
+        <!-- زرار للسبمت -->
+       <input type="submit" value="LOG IN" class="login-btn">
+   </form>
+    </div>
+</main>
+
+    <script>
+        // جافا سكريبت لاظهار و اخفاء الباسورد
+        //عملت onclick على الايقونة عشان لما اضغط عليها تشغل الدالة show
+        //بعدكده عرفت متغير بسورد  وعملت جت الميثود عشان تجيب الاينبوت بتاع الباسورد
+//بعد كده عملت if عشان اتاكد ان الاينبوت موجود
+//بعد كده عملت دالة اسمها show جواها if عشان اتاكد اذا كان نوع الاينبوت password اعملله text و العكس
+//عشان يقدر يبدل بين الاظهار و الاخفاء
+
+
+        let passwordInput = document.getElementById("password-input");
+        if (passwordInput) {
+            function show() {
+                if (passwordInput.type === "password") {
+                    passwordInput.type = "text";
+                } else {
+                    passwordInput.type = "password";
+                }
+            }
+        }
+    </script>
+
+    <!-- <footer class="footer">
+        <a href="https://www.facebook.com/share/14L3F689EZk/" target="_blank">facebook</a>
+        <a href="instagram" target="_blank">instagram</a>
+        <a href="google" target="_blank">google</a>
+        <a href="whatsapp" target="_blank">whatsapp</a>
+        <a href="phone" target="_blank">phone</a>
+    </footer> -->
+
+</body>
+
+</html>
